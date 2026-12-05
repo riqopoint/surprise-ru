@@ -5,7 +5,7 @@
 window.CFG = {
   siteTitle: "31 Envelopes",
   me: "Prabhakar",
-  her: "love",                 // her first name or pet name -> "My dearest {{her}}"
+  her: "Cuttu",                 // her first name or pet name -> "My dearest {{her}}"
   start: "2026-12-05",         // Day 1 (India date). Day 31 = 4 Jan 2027.
   englishStart: "2026-12-15",  // English phase: 20 days, 15 Dec -> 3 Jan
   marriage: "2026-04-28",
@@ -36,34 +36,34 @@ window.CFG = {
      a = ""  ->  not set yet: she just holds the heart for 2 seconds to open that day.
      After 3 wrong tries she sees the hint; after 5 the answer is shown, so she is never locked out. */
   passwords: [
-    { q: "What is the pet name that only I use for you?", a: "", h: "Think of how I whisper it." },
+    { q: "What is the pet name that only I use for you?", a: "bubbu", h: "Think of how I whisper it." },
     { q: "Look at the two clocks. How far ahead is her clock from mine? (hours and minutes)", a: "4:30|4.5|4 30|430|4 hours 30 minutes|4h30|four and a half|four and a half hours|4 and a half|4 and a half hours", h: "Half an hour more than four hours." },
-    { q: "On which date did you become my wife? (day and month)", a: "28 april|28/04|28/4|april 28|28 apr|apr 28|28-04|28-04-2026|28/04/2026", h: "It is in April. The twenty-eighth." },
-    { q: "Which dish do I always say you make better than anyone?", a: "", h: "" },
-    { q: "Which song feels like it was written for us?", a: "", h: "" },
+    { q: "On which date did you become my wife? (day and month)", a: "28 July|28/07|28/7|july 28|28 jul", h: "It start with 7. The twenty-eighth." },
+    { q: "Which dish do I always say you make better than anyone?", a: "aalu bhujiya|bhujiya", h: "rhyme with lalu" },
+    { q: "Which song feels like it was written for us?", a: "tum se|Tum se|Tum Se", h: "" },
     { q: "On which date did we get engaged? (day and month)", a: "4 november|4/11|04/11|november 4|4 nov|nov 4|04-11-2025|4/11/2025", h: "Early November." },
-    { q: "What is your only job today? (one word)", a: "rest|resting|relax", h: "It starts with R." },
+    { q: "What is your only job today? (one word)", a: "love|sex|romance|rest|resting|relax", h: "It starts with ..." },
     { q: "Finish my sentence: 'I believe in you, always and ___'", a: "forever|for ever", h: "It rhymes with 'never'." },
-    { q: "What is the first thing you want to do once the exam is over? (one word)", a: "sleep|rest|nap|relax|sleeping|eat|food", h: "Your pillow is waiting." },
+    { q: "What is the first thing you want to do once the exam is over? (one word)", a: "sleep|rest|nap|relax|sleeping|eat|food|sex|love", h: "Your pillow is waiting." },
     { q: "What is the funny nickname I tease you with?", a: "", h: "" },
     { q: "Complete: 'I ___ you more than yesterday.'", a: "love", h: "Four letters." },
-    { q: "What was the first film we watched together?", a: "", h: "" },
+    { q: "What was the first film we watched together?", a: "chand mera dil", h: "" },
     { q: "What do I say to you every night before sleeping?", a: "", h: "" },
-    { q: "Who said 'I love you' first, you or me?", a: "", h: "Be honest!" },
-    { q: "Which place do we dream of travelling to together?", a: "", h: "" },
-    { q: "Which colour looks most beautiful on you, according to me?", a: "", h: "" },
-    { q: "Which country am I writing to you from?", a: "netherlands|the netherlands|holland|nl", h: "Tulips and windmills." },
+    { q: "Who said 'I love you' first, you or me?", a: "you", h: "Be honest!" },
+    { q: "Which place do we dream of travelling to together?", a: "Andaman Nicobar|andamannicobar", h: "" },
+    { q: "Which colour looks most beautiful on you, according to me?", a: "maroon|marun", h: "" },
+    { q: "Where we had the best kuchu puchhu", a: "Delhi", h: "Tulips and windmills." },
     { q: "What was the first gift I ever gave you?", a: "", h: "" },
     { q: "Which number is today's envelope?", a: "19|nineteen", h: "Count from 5 December." },
-    { q: "What fills the streets here at night in this season? (one word)", a: "lights|light|lamps", h: "Tiny bulbs." },
-    { q: "What is our favourite thing to do together?", a: "", h: "" },
+    { q: "In dream what we were eating together at night on street", a: "icecream", h: "iiiiii." },
+    { q: "What is your favourite thing to do together?", a: "sex", h: "" },
     { q: "Complete: 'Keep your ___ up, love.'", a: "head|chin", h: "Yesterday's letter has it." },
     { q: "What are we celebrating tomorrow? (a number and a word)", a: "8 months|eight months|8 month|eight month|8th month|eighth month|8", h: "Since 28 April." },
     { q: "How many months have I been the luckiest husband?", a: "8|eight", h: "" },
-    { q: "What always has to come with the evening tea, according to me?", a: "", h: "" },
+    { q: "What is the best beverage to me which I always wants to have?", a: "duddhu|dudu|hb|honey bunny", h: "" },
     { q: "How many things should you think of tonight that you are proud of?", a: "3|three", h: "Read the letter again." },
-    { q: "Which year ends tonight?", a: "2026", h: "" },
-    { q: "Which year begins today?", a: "2027", h: "" },
+    { q: "which was our best month till now", a: "July", h: "" },
+    { q: "Which year begins today?", a: "love", h: "" },
     { q: "How many resolutions did you write yesterday?", a: "3|three", h: "" },
     { q: "What number will tomorrow's envelope be?", a: "31|thirty one|thirty-one", h: "The last one." },
     { q: "How many months ago did we get engaged?", a: "14|fourteen", h: "It starts with a one." }
@@ -249,7 +249,7 @@ window.CFG = {
       tiers: [
         { name: "Bronze Star", min: 60, reward: "A handwritten poem, read to you by me on a video call." },
         { name: "Silver Star", min: 75, reward: "The poem, plus a surprise parcel that I will arrange to reach your door." },
-        { name: "Gold Star", min: 85, reward: "Everything above, plus one whole evening where you choose the movie, the food and the plan." }
+        { name: "Gold Star", min: 85, reward: "Everything above, plus whole night talk, no sleep." }
       ],
       loseIfBelow: false,
       consolation: "Every single day you showed up. That is the real prize, and it comes with a long video call from me."
@@ -261,7 +261,7 @@ window.CFG = {
       tiers: [
         { name: "Rising Voice", min: 8, reward: "A video call where we speak only English for ten minutes, and I read you a love letter." },
         { name: "Clear Voice", min: 14, reward: "The call, plus a gift I will choose to match how far you have come." },
-        { name: "Golden Voice", min: 18, reward: "Everything above, plus a day planned entirely by you, whenever we are together." }
+        { name: "Golden Voice", min: 18, reward: "Everything above, plus a one thing of your choice." }
       ],
       loseIfBelow: false,
       consolation: "You started, and you kept going. That is already a victory. We will keep practising together."
